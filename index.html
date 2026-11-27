@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moda y Estilo Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Moda y Estilo Boutique</h1>
+        <p> Sistema de inventario y ventas de ropa</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Registrar producto</h2>
+
+            <form id="formProducto">
+                <input type="text" id="nombre" placeholder="Nombre del producto" required>
+                <input type="text" id="referencia" placeholder="Referencia" required>
+                <input type="text" id="talla" placeholder="Talla" required>
+                <input type="text" id="color" placeholder="Color" required>
+                <input type="number" id="precio" placeholder="Precio" min="1" required>
+                <input type="number" id="cantidad" placeholder="Cantidad disponible" min="0" required>
+
+                <button type="submit">Guardar producto</button>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Inventario de productos</h2>
+            <input type="text" id="buscar" placeholder="Buscar por nombre o referencia">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Referencia</th>
+                        <th>Talla</th>
+                        <th>Color</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaProductos"></tbody>
+            </table>
+        </section>
+
+        <section class="panel">
+            <h2>Registrar venta</h2>
+            <select id="productoVenta">
+                <option value="">Seleccionar producto</option>
+            </select>
+
+            <input type="number" id="cantidadVenta" placeholder="Cantidad a vender" min="1">
+            <button id="btnVender" type="button">Registrar venta</button>
+
+            <h3 id="totalVenta">Total: $0</h3>
+            <p id="mensaje"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto académico - Moda y Estilo Boutique</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
